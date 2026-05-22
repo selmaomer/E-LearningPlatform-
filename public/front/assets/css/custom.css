@@ -1,0 +1,11 @@
+.banner-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+.banner-section > .container {
+    position: relative;
+    z-index: 2;
+}
